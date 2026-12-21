@@ -58,3 +58,7 @@ Contributions are welcome! If you have any suggestions, feel free to fork the re
 ## License
 
 This project is open source and available under the [MIT License](LICENSE).
+
+---
+
+**Contact:** Ankit Rai · [raiankit9621@gmail.com](mailto:raiankit9621@gmail.com) · [GitHub](https://github.com/raiankit1804)
